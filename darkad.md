@@ -6,7 +6,6 @@ Nacido en una familia burguesa humilde, se crio en la localidad de Meidling, cer
 
 Interesado por los problemas sociales, educativos y económicos del momento, trabó amistad con Heinrich Lammasch, destacado jurista austriaco y último primer ministro imperial, que nombró a Seipel ministro de Bienestar Social en su gabinete a finales de 1918. Aunque partidario de la monarquía, tuvo un papel clave en la aceptación de los socialcristianos del nuevo sistema republicano. Revitalizó el catolicismo político austriaco, aliando a los clericales con la gran burguesía vienesa, a menudo judía. Su posición política varió con el tiempo: de decidido partidario del imperio y la dinastía Habsburgo hasta el final de la guerra, pasó en la posguerra a adoptar una actitud conciliadora con los socialistas y el modelo democrático, principalmente para evitar la implantación de una dictadura de izquierdas. Más tarde, entre 1922 y 1924, se alejó de los socialistas y mantuvo alianzas con otros grupos capitalistas y contrarios a los marxistas. Desilusionado paulatinamente con la democracia, a partir de 1927 defendió la sustitución de esta por un sistema autoritario de tintes clericales.
 
-<a href="https://darkad.kr">https://darkad.kr</a>
 [darkad.kr](https://darkad.kr)
 [maldive-karaoke.kr](https://maldive-karaoke.kr)
 [callcenter114.com](https://callcenter114.com)
